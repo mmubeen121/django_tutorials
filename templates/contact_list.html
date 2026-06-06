@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Listings</title>
+  </head>
+  <body>
+    <h1>All Contacts</h1>
+    <hr />
+    {% for contact in contacts %}
+    <li type="1">
+      <a href="{% url 'contact_detail' name=contact.name %}"
+        >Name: {{contact.name}}</a
+      >
+    </li>
+    {% endfor %}
+  </body>
+</html>
